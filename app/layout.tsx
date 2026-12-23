@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   },
   description:
     "A personal space for essays, observations, opinions, and ideas.",
-  metadataBase: new URL("https://example.com"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"),
   openGraph: {
     title: "Personal Blog",
     description:
